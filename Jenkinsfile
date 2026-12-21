@@ -5,7 +5,7 @@ pipeline{
         IMAGE_NAME="abc"
         PYTHON="C:\\Users\\LENOVO\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe"
     }
-    stage{
+    stages{
         stage('1.Checkout code'){
             steps{
                 checkout scm
@@ -30,7 +30,7 @@ pipeline{
     }
     post{
         success{
-            echo"success"
+            echo "success"
         }
         failure{
             echo "fail"
