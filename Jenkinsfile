@@ -1,9 +1,9 @@
 pipeline{
     agent any
     environment{
-        "REGISTRY"="localhost:5000"
-        "IMAGE_NAME"="abc"
-        "PYTHON"="C:\\Users\\LENOVO\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe"
+        REGISTRY="localhost:5000"
+        IMAGE_NAME="abc"
+        PYTHON="C:\\Users\\LENOVO\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe"
     }
     stage{
         stage('1.Checkout code'){
